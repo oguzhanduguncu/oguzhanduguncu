@@ -8,7 +8,6 @@
 
 *Built from first principles. C++ internals, real-time signal processing, and physics simulations — forged in the backroom without heavy abstractions.*
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
 [![Email](https://shields.io)](mailto:oguzhanduguncu@gmail.com)
 
 </div>
@@ -51,6 +50,6 @@
 
 > *"Interested in performance-critical systems, simulation, and turning statistical rigor into things that actually work in production."*
 >
-> **🚪 Door's Open — Drop a message at `oguzhanduguncu@gmail.com` or connect on [LinkedIn](https://linkedin.com).**
+> **🚪 Door's Open — Drop a message at `oguzhanduguncu@gmail.com`.**
 
 </div>
