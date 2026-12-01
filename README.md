@@ -22,7 +22,7 @@
   * Features Order Flow Imbalance (OFI) tracking, hysteresis-based regime classification, momentum signal chains, and a GradientBoosting precursor model.
   * Backed by statistically validated hypotheses and rigorous backtesting — *no vibes, just math*.
 
-* **⚙️ [engine_playground](https://github.com)** *(Open Source · C++ Sandbox)*
+* **⚙️ [engine_playground]([https://github.com](https://github.com/oguzhanduguncu/engine_playground))** *(Open Source · C++ Sandbox)*
   * **Physics & Collision:** Rigid body dynamics with Continuous Collision Detection (CCD) & split-impulse solvers.
   * **Multi-Agent Navigation:** RVO/ORCA simulations demonstrating emergent lane formation in bidirectional flow.
   * **Estimation & ML:** Kalman filtering (originally built for missile-tracking use cases) and a neural network module written from scratch with zero external frameworks.
